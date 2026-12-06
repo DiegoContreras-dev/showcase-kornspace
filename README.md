@@ -35,9 +35,17 @@ Hecho en equipo junto a:
 - [@Clerians](https://github.com/Clerians)
 
 ## 🏗️ Arquitectura
-<div align="center">
-<img src="https://mermaid.ink/img/Zmxvd2NoYXJ0IFRECiAgVVtVc3VhcmlvXSAtLT4gV1tGcm9udGVuZF0KICBXIC0tPiBBW0FQSSBOZXN0SlNdCiAgQSAtLT4gREJbKFBvc3RncmVTUUwpXQogIEEgLS0-IFJbKFJlZGlzKV0KICBBIC0tPiBTWyhTMyldCiAgQSAtLT4gUVtbQ29sYSBTUVNdXQogIGNsYXNzRGVmIG4gZmlsbDojMTQ0NzdFLHN0cm9rZTojMkJDMEU0LGNvbG9yOiNmZmYKICBjbGFzcyBBLERCLFEsUixTLFUsVyBu?type=png&bgColor=!white&width=900" alt="Diagrama de arquitectura de KornSpace" width="100%"/>
-</div>
+```mermaid
+flowchart LR
+  U[Usuario] --> W[Frontend]
+  W --> A[API NestJS]
+  A --> DB[(PostgreSQL)]
+  A --> R[(Redis)]
+  A --> S[(S3)]
+  A --> Q[[Cola SQS]]
+  classDef n fill:#14477E,stroke:#2BC0E4,color:#fff
+  class A,DB,Q,R,S,U,W n
+```
 
 > 🔒 El código es privado. Este repositorio solo muestra el proyecto: no contiene código fuente, credenciales ni datos personales.
 
