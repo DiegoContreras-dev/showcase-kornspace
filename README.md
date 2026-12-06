@@ -31,8 +31,8 @@
 
 ## 🤝 Equipo y créditos
 Hecho en equipo junto a:
-- Daniel Durán García
-- CL3P3
+- [@Charmandiox9](https://github.com/Charmandiox9)
+- [@Clerians](https://github.com/Clerians)
 
 ## 🏗️ Arquitectura
 ```mermaid
